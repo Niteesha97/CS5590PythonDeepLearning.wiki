@@ -23,17 +23,16 @@ Above we have implemented the naive bayes method using the scikit learn library.
 
 Above we implemented the svm method using the scikit learn library and same as above the same procedure but here we fit the model and the kernel is used as linear.
 
-From the above outputs we can see that the svm method has the highest accuracy than naive bayes method as in the naive bayes each feature is independent of each other whereas in the svm method we have a model where we find hyperplane with the largest margin that splits the input space into two region. Here the values also change when we change the test_size and random_state and the accuracy  changes time to time.
+From the above outputs we can see that the svm method has the highest accuracy than naive bayes method as in the naive bayes each feature is independent of each other and fit the model accordingly whereas in the svm method we have a model where we find hyperplane with the largest margin that splits the input space into two region. Here the values also change when we change the test_size and random_state and the accuracy  changes time to time.
 
 ## TASK 3
 * Use the SVM with RBF kernel on the same dataset.
 ![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/prog%203.PNG)
 
-
-
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/rbf%20svm.PNG)
 
 Above we implemented the svm with the rbf kernel method using the scikit learn library and same as the linear kernel the program is executed and the kerne is used as rbf.
 
-
+# VIDEO LINK : 
 
 
