@@ -27,6 +27,8 @@ From the above outputs we can see that the svm method has the highest accuracy t
 
 ## TASK 3
 * Use the SVM with RBF kernel on the same dataset.
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/prog%203.PNG)
+
 
 
 
