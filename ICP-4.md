@@ -34,6 +34,6 @@ From the above outputs we can see that the svm method has the highest accuracy t
 Above we implemented the svm with the rbf kernel method using the scikit learn library and same as the linear kernel the program is executed and the kerne is used as rbf.
 Here we get the same accuracy as we have kept the test_size and random_state same but if we change them then the accuracies also changes.
 
-# VIDEO LINK : 
+### VIDEO LINK : https://drive.google.com/drive/u/0/folders/1EMnqeWQ0B0S1jHlSDx07bCGmcxPEWQfj
 
 
