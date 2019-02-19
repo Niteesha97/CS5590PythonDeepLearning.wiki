@@ -11,8 +11,25 @@ To exercise different algorithms using the iris dataset given.
    training and testing part and Evaluate the model on testing part.
 ![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/prog%201.PNG)
 
-
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/naivebayes.PNG)
 
 Above we have implemented the naive bayes method using the scikit learn library. first we imported the dataset library, metric function, cross validation split function and gaussian model which i have used for the dataset. Load the iris dataset and then we divide the dataset into training and test data  using the cross validation. Now we fit the model with training and test it using test data. We will then calculate the accuracy of the predicted and actual values of the test data.
 
 ## TASK 2
+* Implement linear SVM method using scikit library and use the iris dataset given.
+
+ 
+Above we implemented the svm method using the scikit learn library and same as above the same procedure but here we fit the model and the kernel is used as linear.
+
+From the above outputs we can see that the svm method has the highest accuracy than naive bayes method as in the naive bayes each feature is independent of each other whereas in the svm method we have a model where we find hyperplane with the largest margin that splits the input space into two region. Here the values also change when we change the test_size and random_state and the accuracy  changes time to time.
+
+## TASK 3
+* Use the SVM with RBF kernel on the same dataset.
+
+
+
+Above we implemented the svm with the rbf kernel method using the scikit learn library and same as the linear kernel the program is executed and the kerne is used as rbf.
+
+
+
+
