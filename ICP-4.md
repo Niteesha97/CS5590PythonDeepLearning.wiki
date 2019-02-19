@@ -32,6 +32,7 @@ From the above outputs we can see that the svm method has the highest accuracy t
 ![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/rbf%20svm.PNG)
 
 Above we implemented the svm with the rbf kernel method using the scikit learn library and same as the linear kernel the program is executed and the kerne is used as rbf.
+Here we get the same accuracy as we have kept the test_size and random_state same but if we change them then the accuracies also changes.
 
 # VIDEO LINK : 
 
