@@ -1,7 +1,7 @@
 ## PYTHON AND DEEP LEARNING CLASS
 ## IN CLASS PROGRAMMING 4
 ## NITEESHA KOTHINTI
-## CLASS ID : 31
+## CLASS ID : 20
 
 ## OBJECTIVE
 To exercise different algorithms using the iris dataset given.
