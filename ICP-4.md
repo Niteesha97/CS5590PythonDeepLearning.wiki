@@ -17,8 +17,9 @@ Above we have implemented the naive bayes method using the scikit learn library.
 
 ## TASK 2
 * Implement linear SVM method using scikit library and use the iris dataset given.
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/svm%20linear.PNG) 
 
- 
+
 Above we implemented the svm method using the scikit learn library and same as above the same procedure but here we fit the model and the kernel is used as linear.
 
 From the above outputs we can see that the svm method has the highest accuracy than naive bayes method as in the naive bayes each feature is independent of each other whereas in the svm method we have a model where we find hyperplane with the largest margin that splits the input space into two region. Here the values also change when we change the test_size and random_state and the accuracy  changes time to time.
