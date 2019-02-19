@@ -17,8 +17,9 @@ Above we have implemented the naive bayes method using the scikit learn library.
 
 ## TASK 2
 * Implement linear SVM method using scikit library and use the iris dataset given.
-![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/svm%20linear.PNG) 
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/prog%202.PNG)
 
+![](https://github.com/Niteesha97/CS5590PythonDeepLearning/blob/master/ICP%204/DOCUMENTATION/svm%20linear.PNG) 
 
 Above we implemented the svm method using the scikit learn library and same as above the same procedure but here we fit the model and the kernel is used as linear.
 
